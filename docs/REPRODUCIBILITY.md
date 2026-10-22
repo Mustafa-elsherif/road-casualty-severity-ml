@@ -98,11 +98,18 @@ The manifest is what lets you tell the two cases apart.
 `config/config.yaml` holds a single `random_seed`, read through
 `road_safety.config.seed()`. There is one seed in the project, not one per file.
 
-**What is still not bit-identical.** Floating-point reductions in BLAS can
-differ across CPU architectures and thread counts, so the fourth decimal place
-of a metric may vary between machines. Model *selection* and every conclusion
-in the report are unaffected. Set `LOKY_MAX_CPU_COUNT` if you want to reduce
-even that variation.
+**Measured result on this machine.** Notebook 05 retrained the model from
+scratch in a separate kernel, independently of `scripts/run_pipeline.py`. The
+resulting `models/ksi_pipeline.joblib` was **byte-identical** to the one the
+pipeline had produced - `git diff` reported no change at all. Only the
+`created_utc` timestamp in the metadata sidecar differed. So on a fixed machine
+the training is exactly reproducible, not merely approximately so.
+
+**What is still not guaranteed bit-identical across machines.**
+Floating-point reductions in BLAS can differ by CPU architecture and thread
+count, so the fourth decimal place of a metric may vary between machines. Model
+*selection* and every conclusion in the report are unaffected. Set
+`LOKY_MAX_CPU_COUNT` to a fixed value to reduce even that variation.
 
 ---
 

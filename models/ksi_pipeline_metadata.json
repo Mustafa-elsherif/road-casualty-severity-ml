@@ -1,6 +1,6 @@
 {
   "model_name": "Gradient Boosting (HistGBM)",
-  "created_utc": "2026-10-22T16:23:06+00:00",
+  "created_utc": "2026-10-22T16:59:59+00:00",
   "target": {
     "source_column": "casualty_severity",
     "name": "is_ksi",
@@ -217,5 +217,5 @@
     "numpy": "2.1.3",
     "joblib": "1.4.2"
   },
-  "notes": "Selected by validation ROC-AUC from 4 candidates. Decision threshold 0.223 tuned on the validation split only."
+  "notes": "Selected by validation ROC-AUC from 4 candidates. Threshold 0.2231 tuned on the validation split only."
 }
