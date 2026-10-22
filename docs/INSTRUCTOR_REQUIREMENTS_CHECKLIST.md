@@ -370,7 +370,7 @@ Interactive Plotly versions of all eight are on dashboard page **D**, and
 | | |
 |---|---|
 | **Requirement** | Meaningful automated tests |
-| **Evidence** | `tests/` - 7 files |
+| **Evidence** | `tests/` - 8 files |
 | **Verification** | `pytest -q` run; `verify_project.py` runs the suite again and fails on a non-zero exit code |
 | **Status** | **VERIFIED** |
 | **Notes** | 230 tests. Includes regression tests for both data traps and an assertion that the preprocessor's learned mean matches the training split, not the full dataset |
@@ -407,7 +407,7 @@ Interactive Plotly versions of all eight are on dashboard page **D**, and
 | Data acquisition is reproducible | `scripts/download_data.py`, no credentials needed | **VERIFIED** |
 | Dataset manifest with provenance | `data/raw/MANIFEST.json` | **VERIFIED** |
 | Raw / interim / processed kept separate | `data/README.md` | **VERIFIED** |
-| Cleaning log of every transformation | `outputs/tables/cleaning_log.csv`, 57 entries; a test asserts every entry has a justification | **VERIFIED** |
+| Cleaning log of every transformation | `outputs/tables/cleaning_log.csv`, 56 entries; a test asserts every entry has a justification | **VERIFIED** |
 | Cleaned data reloaded and verified | Notebook 03 §13 reloads the Parquet and compares shape and dtypes | **VERIFIED** |
 | Before/after quality comparison | `outputs/tables/quality_before_after.csv`; Report §5.4 | **VERIFIED** |
 | Leakage prevention | Excluded by name **and asserted** in code | **VERIFIED** |

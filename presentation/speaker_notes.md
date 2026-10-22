@@ -297,7 +297,7 @@ Numbers you should all know by heart, because they come up in almost any questio
 ### Slide 6: How we cleaned it (2 minutes)
 
 > "Four numbers at the top summarise the discipline we held ourselves to:
-> **57 transformations, every one logged with a justification**;
+> **56 transformations, every one logged with a justification**;
 > every changed cell accounted for; **zero rows silently dropped**; and **zero
 > sentinel codes remaining**, verified by running the audit a second time on the
 > cleaned data.
@@ -355,7 +355,7 @@ Numbers you should all know by heart, because they come up in almost any questio
 
 - *"How do you know the cleaning worked?"*
   We run the whole audit again on the cleaned data. Hidden sentinels: 0. Columns
-  storing a date as text: 0. Rows lost: 0. And we have 215 automated tests,
+  storing a date as text: 0. Rows lost: 0. And we have 230 automated tests,
   including ones that assert the two traps are handled correctly.
 
 **Suggested time:** 2 minutes.
@@ -442,11 +442,11 @@ Numbers you should all know by heart, because they come up in almost any questio
 ### Slide 8: Conclusions, limitations, next steps (1.5 minutes)
 
 > "To wrap up. We merged three tables into 389,132 casualty records with
-> none lost, revealed 1,233,605 hidden missing cells, logged 57
+> none lost, revealed 1,233,605 hidden missing cells, logged 56
 > transformations with zero rows silently dropped, documented all
 > 59 columns against the publisher's own code list, built all eight
 > chart types, and trained a model reaching ROC-AUC
-> 0.743. All backed by 215 automated tests.
+> 0.743. All backed by 230 automated tests.
 >
 > But the lessons matter more than the numbers.
 >

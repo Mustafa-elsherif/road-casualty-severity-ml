@@ -141,7 +141,7 @@ it calls the same aggregation functions.
 ## 7. Every transformation is recorded
 
 `outputs/tables/cleaning_log.csv` has one row per change, with the problem, the
-action, the number of rows and cells affected, and a written justification. 57
+action, the number of rows and cells affected, and a written justification. 56
 entries, 0 rows silently dropped.
 
 A test asserts that **every** entry has a justification longer than 20
@@ -211,13 +211,13 @@ the last decimal are acceptable (see section 4); large differences are not.
 | Merged columns | 59 raw, 93 cleaned |
 | Hidden sentinel cells in the raw merge | 1,233,605 |
 | Blank cells in the raw merge | 30 |
-| Cleaning log entries | 57 |
+| Cleaning log entries | 56 |
 | Rows removed by cleaning | 0 |
 | Sentinel cells after cleaning | 0 |
 | KSI positives | 84,592 (21.74%) |
 | Test ROC-AUC | 0.743 |
 | Test recall on KSI | 0.689 |
-| Tests passing | 215 |
+| Tests passing | 230 |
 
 ---
 

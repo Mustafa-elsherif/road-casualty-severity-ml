@@ -46,7 +46,7 @@ casualty was **Killed or Seriously Injured (KSI)** rather than slightly injured.
 | Distinct collisions | 306,710 |
 | Columns after merging | 59 raw, 93 after cleaning and feature engineering |
 | Hidden missing cells found | **1,233,605** stored as sentinel codes |
-| Logged cleaning transformations | 57, with 0 rows silently dropped |
+| Logged cleaning transformations | 56, with 0 rows silently dropped |
 | Target | `is_ksi` - 21.7% positive (84,592 of 389,132) |
 | Selected model | Gradient Boosting (HistGradientBoosting) |
 | Test ROC-AUC | **0.743** vs 0.500 for the baseline |
@@ -157,7 +157,7 @@ D:\Project Data Cleansing\
 +-- outputs\                      figures, tables, metrics, cleaned samples
 +-- reports\                      phase1_report.docx / .pdf
 +-- presentation\                 the .pptx + speaker notes
-+-- tests\                        215 automated tests
++-- tests\                        230 automated tests
 '-- docs\                         dictionary, selection, quality report, model card
 ```
 

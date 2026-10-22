@@ -324,7 +324,7 @@ def section_texts(data: Dict[str, Any]) -> Dict[str, Any]:
             "transformation recorded in a log that states the problem, the action, the number "
             "of cells affected and the justification. *Measure of success:* the pipeline runs "
             "end to end from the raw files with a single command, and the log accounts for "
-            "every change. **Achieved:** 57 logged transformations, 0 rows silently dropped.",
+            "every change. **Achieved:** 56 logged transformations, 0 rows silently dropped.",
             "**Objective 2 - Quantify data quality before and after.** Produce a measured "
             "scorecard rather than a narrative claim. *Measure of success:* every hidden "
             "sentinel code is converted to a real missing value, verified by a post-cleaning "
@@ -1064,11 +1064,11 @@ def build_docx(data: Dict[str, Any], texts: Dict[str, Any], destination: Path) -
                    "Four mechanisms keep the project honest. **A single shared library:** the "
                    "notebooks, dashboard, scripts and tests all import the same cleaning and "
                    "preprocessing functions, so the dashboard cannot display a number that "
-                   "differs from this report. **A cleaning log:** 57 entries recording the "
+                   "differs from this report. **A cleaning log:** 56 entries recording the "
                    "problem, action, cells affected and justification for every change. "
                    "**Validation before and after:** schema, primary-key, range, coordinate "
                    "and cross-table checks, all of which pass. **An automated test suite:** "
-                   "215 tests, including explicit regression tests for the two traps - that "
+                   "230 tests, including explicit regression tests for the two traps - that "
                    "negative longitudes survive cleaning, and that under-16 cyclists are not "
                    "nulled.")
 
@@ -1485,10 +1485,10 @@ def build_pdf(data: Dict[str, Any], texts: Dict[str, Any], destination: Path) ->
     paragraph("Four mechanisms keep the project honest. **A single shared library:** the "
               "notebooks, dashboard, scripts and tests import the same cleaning and "
               "preprocessing functions, so the dashboard cannot display a number that differs "
-              "from this report. **A cleaning log:** 57 entries recording the problem, action, "
+              "from this report. **A cleaning log:** 56 entries recording the problem, action, "
               "cells affected and justification for every change. **Validation before and "
               "after:** schema, primary-key, range, coordinate and cross-table checks, all of "
-              "which pass. **An automated test suite:** 215 tests, including explicit "
+              "which pass. **An automated test suite:** 230 tests, including explicit "
               "regression tests for the two traps - that negative longitudes survive cleaning, "
               "and that under-16 cyclists are not nulled.")
 

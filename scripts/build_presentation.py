@@ -545,7 +545,7 @@ def slide_6(presentation: Presentation, d: Dict[str, Any]) -> None:
                  "Every change logged, justified and validated", "Student 3")
 
     log = d["cleaning_log"]
-    entries = len(log) if log is not None else 57
+    entries = len(log) if log is not None else 56
     cells = int(log["cells_changed"].sum()) if log is not None else 0
     removed = int(log["rows_removed"].sum()) if log is not None else 0
 
@@ -689,12 +689,12 @@ def slide_8(presentation: Presentation, d: Dict[str, Any]) -> None:
     bullets(slide, Inches(0.55), Inches(1.76), Inches(4.0), Inches(4.4), [
         f"Merged 3 tables into **{d['rows']:,} casualty records**, with 0 lost.",
         f"Revealed **{d['sentinel']:,} hidden missing cells** that `isna()` could not see.",
-        "**57 logged transformations**, 0 rows silently dropped.",
+        "**56 logged transformations**, 0 rows silently dropped.",
         f"Documented all **{d['raw_cols']} columns** against the publisher's own code list.",
         "Built **all 8 required chart types**, each interpreted.",
         f"Trained a model reaching **ROC-AUC "
         f"{d['metrics'].get('test', {}).get('roc_auc', 0):.3f}** against 0.500.",
-        "**215 automated tests**, including regression tests for both data traps.",
+        "**230 automated tests**, including regression tests for both data traps.",
     ], size=11.5, gap=5)
 
     textbox(slide, Inches(4.85), Inches(1.38), Inches(4.0), Inches(0.3),
@@ -1052,7 +1052,7 @@ Numbers you should all know by heart, because they come up in almost any questio
 ### Slide 6: How we cleaned it (2 minutes)
 
 > "Four numbers at the top summarise the discipline we held ourselves to:
-> **57 transformations, every one logged with a justification**;
+> **56 transformations, every one logged with a justification**;
 > every changed cell accounted for; **zero rows silently dropped**; and **zero
 > sentinel codes remaining**, verified by running the audit a second time on the
 > cleaned data.
@@ -1110,7 +1110,7 @@ Numbers you should all know by heart, because they come up in almost any questio
 
 - *"How do you know the cleaning worked?"*
   We run the whole audit again on the cleaned data. Hidden sentinels: 0. Columns
-  storing a date as text: 0. Rows lost: 0. And we have 215 automated tests,
+  storing a date as text: 0. Rows lost: 0. And we have 230 automated tests,
   including ones that assert the two traps are handled correctly.
 
 **Suggested time:** 2 minutes.
@@ -1197,11 +1197,11 @@ Numbers you should all know by heart, because they come up in almost any questio
 ### Slide 8: Conclusions, limitations, next steps (1.5 minutes)
 
 > "To wrap up. We merged three tables into {d['rows']:,} casualty records with
-> none lost, revealed {d['sentinel']:,} hidden missing cells, logged 57
+> none lost, revealed {d["sentinel"]:,} hidden missing cells, logged 56
 > transformations with zero rows silently dropped, documented all
 > {d['raw_cols']} columns against the publisher's own code list, built all eight
 > chart types, and trained a model reaching ROC-AUC
-> {test.get('roc_auc', 0):.3f}. All backed by 215 automated tests.
+> {test.get('roc_auc', 0):.3f}. All backed by 230 automated tests.
 >
 > But the lessons matter more than the numbers.
 >

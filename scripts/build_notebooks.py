@@ -2054,7 +2054,7 @@ print(f"Cleaning log saved: {log_path.relative_to(ROOT)}  ({len(log_frame)} entr
 | Target creation | `is_ksi` | 389,132 | 0 |
 | Column removal | 3 | - | 0 |
 
-**57 logged transformations. Zero rows dropped.**
+**56 logged transformations. Zero rows dropped.**
 
 ### Decisions worth remembering
 
@@ -3318,7 +3318,7 @@ a serious or fatal injury, and can we predict it?**
 - the model saw no column derived from the outcome;
 - the test split was used exactly once;
 - every transformation is logged with a justification;
-- and 215 automated tests, including regression tests for both data traps, hold
+- and 230 automated tests, including regression tests for both data traps, hold
   it in place.
 
 **The central lesson.** The hardest part of this project was not the model. It
