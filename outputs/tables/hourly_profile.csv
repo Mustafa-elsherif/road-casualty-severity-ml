@@ -1,0 +1,73 @@
+hour,road_user,casualties,ksi,ksi_rate_pct
+0,Driver or rider,3914,958,24.48
+0,Passenger,1905,493,25.88
+0,Pedestrian,757,322,42.54
+1,Driver or rider,2591,617,23.81
+1,Passenger,1322,339,25.64
+1,Pedestrian,489,209,42.74
+2,Driver or rider,1932,473,24.48
+2,Passenger,1049,333,31.74
+2,Pedestrian,336,141,41.96
+3,Driver or rider,1594,406,25.47
+3,Passenger,782,216,27.62
+3,Pedestrian,280,113,40.36
+4,Driver or rider,1560,410,26.28
+4,Passenger,628,166,26.43
+4,Pedestrian,235,102,43.4
+5,Driver or rider,2644,694,26.25
+5,Passenger,638,163,25.55
+5,Pedestrian,314,133,42.36
+6,Driver or rider,5495,1286,23.4
+6,Passenger,882,193,21.88
+6,Pedestrian,587,225,38.33
+7,Driver or rider,11514,2350,20.41
+7,Passenger,1428,204,14.29
+7,Pedestrian,1898,562,29.61
+8,Driver or rider,16339,2820,17.26
+8,Passenger,3005,351,11.68
+8,Pedestrian,4733,1045,22.08
+9,Driver or rider,11740,2237,19.05
+9,Passenger,2544,390,15.33
+9,Pedestrian,2350,683,29.06
+10,Driver or rider,11237,2377,21.15
+10,Passenger,3213,518,16.12
+10,Pedestrian,2465,764,30.99
+11,Driver or rider,12994,2648,20.38
+11,Passenger,4076,653,16.02
+11,Pedestrian,2700,825,30.56
+12,Driver or rider,14487,3059,21.12
+12,Passenger,4647,766,16.48
+12,Pedestrian,3094,943,30.48
+13,Driver or rider,15338,3223,21.01
+13,Passenger,4834,735,15.2
+13,Pedestrian,3262,981,30.07
+14,Driver or rider,16292,3429,21.05
+14,Passenger,5208,867,16.65
+14,Pedestrian,3530,1082,30.65
+15,Driver or rider,19241,3894,20.24
+15,Passenger,6192,974,15.73
+15,Pedestrian,6713,1875,27.93
+16,Driver or rider,21386,4312,20.16
+16,Passenger,6055,873,14.42
+16,Pedestrian,5316,1570,29.53
+17,Driver or rider,22649,4450,19.65
+17,Passenger,5925,850,14.35
+17,Pedestrian,5287,1649,31.19
+18,Driver or rider,17888,3606,20.16
+18,Passenger,4971,787,15.83
+18,Pedestrian,4385,1396,31.84
+19,Driver or rider,13402,2830,21.12
+19,Passenger,3972,663,16.69
+19,Pedestrian,3296,1096,33.25
+20,Driver or rider,10055,2224,22.12
+20,Passenger,3288,602,18.31
+20,Pedestrian,2154,819,38.02
+21,Driver or rider,8624,2032,23.56
+21,Passenger,3133,630,20.11
+21,Pedestrian,1750,660,37.71
+22,Driver or rider,7311,1725,23.59
+22,Passenger,2931,677,23.1
+22,Pedestrian,1412,597,42.28
+23,Driver or rider,5413,1305,24.11
+23,Passenger,2447,558,22.8
+23,Pedestrian,1074,434,40.41

@@ -1,0 +1,6 @@
+column,distinct_values,values_with_stray_whitespace,values_that_merge_when_case_normalised
+collision_index,306710,0,0
+date,1096,0,0
+time,1440,0,0
+local_authority_ons_district,353,0,0
+generic_make_model,857,18,1

@@ -1,0 +1,11 @@
+indicator,value
+Rows,389132.0
+Columns,93.0
+Cells,36189276.0
+Blank cells,1397178.0
+Hidden sentinel cells ('unknown' codes),0.0
+True missing cells (blank + sentinel),1397178.0
+True missing cells (%),3.86
+Exact duplicate rows,0.0
+Columns still storing a date/time as text,0.0
+Constant / near-constant columns,3.0

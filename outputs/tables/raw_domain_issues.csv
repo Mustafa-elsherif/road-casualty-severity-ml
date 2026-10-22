@@ -1,0 +1,11 @@
+issue,rows_affected,pct_of_rows,verdict,note
+Driver/rider recorded as under 16 (any vehicle),6611,1.699,SUSPICIOUS,"Most are cyclists and e-scooter riders, for whom this is valid."
+Driver under 16 of a vehicle that requires a licence,547,0.141,CONFIRMED DEFECT,Impossible under any GB licence category; treated as unknown.
+Engine capacity below 50 cc (excluding the -1 sentinel),859,0.221,CONFIRMED DEFECT,No road-legal combustion vehicle is under 50 cc; likely a unit or entry error.
+"Engine capacity above 10,000 cc",1323,0.34,CONFIRMED DEFECT,Far beyond any road vehicle; likely cc recorded in the wrong unit.
+Collision location missing (no coordinates),15,0.004,CONFIRMED DEFECT,Cannot be mapped; the rest of the record is still usable.
+Coordinates outside the Great Britain bounding box,0,0.0,NONE FOUND,A negative longitude is normal in GB (west of Greenwich) and is not an error.
+Vehicle make/model recorded as the literal string '-1',94225,24.214,CONFIRMED DEFECT,A text column carrying a numeric missing-data sentinel.
+Vehicle make present but model text says 'MODEL MISSING',9851,2.532,CONFIRMED DEFECT,Partially populated free text; the make is still usable.
+Collision reporting more than 50 casualties,212,0.054,VERIFIED AS GENUINE,"An extreme statistical outlier, but the stated count matches the number of casualty rows actually present, so it is a real mass-casualty event, not an error."
+Casualty is a driver (class 1) but is also coded as a car passenger,712,0.183,CONFIRMED DEFECT,Logically contradictory: one person cannot be both.

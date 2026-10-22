@@ -1,0 +1,4 @@
+check,count,pct_of_rows
+Exact duplicate rows (all columns identical),0,0.0
+"Duplicate primary key ('collision_index', 'vehicle_reference', 'casualty_reference')",0,0.0
+Repeated collision_index (expected: several casualties per crash),82422,21.18

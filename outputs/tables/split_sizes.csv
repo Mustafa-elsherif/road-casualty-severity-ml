@@ -1,0 +1,4 @@
+split,rows,positives (KSI),positive_rate_%
+train,249044,54138,21.74
+validation,62261,13535,21.74
+test,77827,16919,21.74

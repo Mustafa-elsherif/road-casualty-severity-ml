@@ -1,0 +1,33 @@
+column,reason_for_exclusion
+casualty_adjusted_severity_serious,TARGET LEAKAGE: derived from the recorded injury severity
+casualty_adjusted_severity_slight,TARGET LEAKAGE: derived from the recorded injury severity
+casualty_age_group,Banded duplicate of age_of_casualty
+casualty_injury_based,TARGET LEAKAGE: derived from the recorded injury severity
+casualty_reference,"Identifier: labels a record, does not measure it"
+casualty_severity,TARGET LEAKAGE: derived from the recorded injury severity
+casualty_severity_label,Text form of the target
+collision_adjusted_severity_serious,TARGET LEAKAGE: derived from the recorded injury severity
+collision_adjusted_severity_slight,TARGET LEAKAGE: derived from the recorded injury severity
+collision_date,Replaced by year / month / day_name / is_weekend features
+collision_datetime,Replaced by extracted calendar and clock features
+collision_index,"Identifier: labels a record, does not measure it"
+collision_injury_based,TARGET LEAKAGE: derived from the recorded injury severity
+collision_ref_no,"Identifier: labels a record, does not measure it"
+collision_severity,TARGET LEAKAGE: derived from the recorded injury severity
+day_name,Duplicate of day_of_week
+did_police_officer_attend_scene_of_accident,Partly a consequence of severity rather than a cause of it
+enhanced_casualty_severity,TARGET LEAKAGE: derived from the recorded injury severity
+enhanced_severity_collision,TARGET LEAKAGE: derived from the recorded injury severity
+generic_make_model,Very high cardinality free text; replaced by vehicle_make
+is_ksi,This is the target variable
+latitude,Encourages memorising places rather than learning risk factors
+local_authority_ons_district,353 categories; its signal is captured by urban_or_rural_area
+longitude,Encourages memorising places rather than learning risk factors
+lsoa_of_accident_location,"Identifier: labels a record, does not measure it"
+lsoa_of_casualty,"Identifier: labels a record, does not measure it"
+lsoa_of_driver,"Identifier: labels a record, does not measure it"
+month_name,Duplicate of the numeric month
+police_force,"Administrative unit, not a property of the collision"
+speed_limit_band,Banded duplicate of speed_limit
+time_of_day_band,Banded duplicate of collision_hour
+vehicle_reference,"Identifier: labels a record, does not measure it"

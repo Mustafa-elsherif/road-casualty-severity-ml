@@ -1,0 +1,11 @@
+indicator,value_before,value_after,change
+Blank cells,30.0,1397178.0,1397148.0
+Cells,22958788.0,36189276.0,13230488.0
+Columns,59.0,93.0,34.0
+Columns still storing a date/time as text,2.0,0.0,-2.0
+Constant / near-constant columns,1.0,3.0,2.0
+Exact duplicate rows,0.0,0.0,0.0
+Hidden sentinel cells ('unknown' codes),1233605.0,0.0,-1233605.0
+Rows,389132.0,389132.0,0.0
+True missing cells (%),5.37,3.86,-1.5100000000000002
+True missing cells (blank + sentinel),1233635.0,1397178.0,163543.0

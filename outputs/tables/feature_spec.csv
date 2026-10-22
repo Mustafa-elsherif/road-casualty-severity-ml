@@ -1,0 +1,73 @@
+feature,group,treatment
+age_of_casualty,numeric,median impute + standard scale
+age_of_driver,numeric,median impute + standard scale
+age_of_vehicle,numeric,median impute + standard scale
+engine_capacity_cc,numeric,median impute + standard scale
+speed_limit,numeric,median impute + standard scale
+number_of_vehicles,numeric,median impute + standard scale
+number_of_casualties,numeric,median impute + standard scale
+collision_hour,numeric,median impute + standard scale
+casualty_imd_decile,numeric,median impute + standard scale
+driver_imd_decile,numeric,median impute + standard scale
+month,numeric,median impute + standard scale
+day_of_month,numeric,median impute + standard scale
+week_of_year,numeric,median impute + standard scale
+quarter,numeric,median impute + standard scale
+year,numeric,median impute + standard scale
+hour_sin,numeric,median impute + standard scale
+hour_cos,numeric,median impute + standard scale
+casualty_class,categorical,most-frequent impute + one-hot encode
+sex_of_casualty,categorical,most-frequent impute + one-hot encode
+casualty_type,categorical,most-frequent impute + one-hot encode
+car_passenger,categorical,most-frequent impute + one-hot encode
+bus_or_coach_passenger,categorical,most-frequent impute + one-hot encode
+pedestrian_location,categorical,most-frequent impute + one-hot encode
+pedestrian_movement,categorical,most-frequent impute + one-hot encode
+pedestrian_road_maintenance_worker,categorical,most-frequent impute + one-hot encode
+escooter_flag,categorical,most-frequent impute + one-hot encode
+day_of_week,categorical,most-frequent impute + one-hot encode
+first_road_class,categorical,most-frequent impute + one-hot encode
+road_type,categorical,most-frequent impute + one-hot encode
+junction_detail,categorical,most-frequent impute + one-hot encode
+junction_control,categorical,most-frequent impute + one-hot encode
+pedestrian_crossing,categorical,most-frequent impute + one-hot encode
+light_conditions,categorical,most-frequent impute + one-hot encode
+weather_conditions,categorical,most-frequent impute + one-hot encode
+road_surface_conditions,categorical,most-frequent impute + one-hot encode
+special_conditions_at_site,categorical,most-frequent impute + one-hot encode
+carriageway_hazards,categorical,most-frequent impute + one-hot encode
+urban_or_rural_area,categorical,most-frequent impute + one-hot encode
+trunk_road_flag,categorical,most-frequent impute + one-hot encode
+vehicle_type,categorical,most-frequent impute + one-hot encode
+towing_and_articulation,categorical,most-frequent impute + one-hot encode
+vehicle_manoeuvre,categorical,most-frequent impute + one-hot encode
+junction_location,categorical,most-frequent impute + one-hot encode
+skidding_and_overturning,categorical,most-frequent impute + one-hot encode
+hit_object_in_carriageway,categorical,most-frequent impute + one-hot encode
+vehicle_leaving_carriageway,categorical,most-frequent impute + one-hot encode
+hit_object_off_carriageway,categorical,most-frequent impute + one-hot encode
+first_point_of_impact,categorical,most-frequent impute + one-hot encode
+vehicle_left_hand_drive,categorical,most-frequent impute + one-hot encode
+journey_purpose_of_driver,categorical,most-frequent impute + one-hot encode
+sex_of_driver,categorical,most-frequent impute + one-hot encode
+propulsion_code,categorical,most-frequent impute + one-hot encode
+vehicle_make,categorical,most-frequent impute + one-hot encode
+vehicle_model_known,categorical,most-frequent impute + one-hot encode
+is_weekend,binary,most-frequent impute only
+is_night,binary,most-frequent impute only
+is_rush_hour,binary,most-frequent impute only
+is_elderly_casualty,binary,most-frequent impute only
+is_child_casualty,binary,most-frequent impute only
+is_unprotected_casualty,binary,most-frequent impute only
+is_pedestrian,binary,most-frequent impute only
+is_high_speed_road,binary,most-frequent impute only
+is_dark,binary,most-frequent impute only
+is_dark_unlit,binary,most-frequent impute only
+is_adverse_weather,binary,most-frequent impute only
+is_slippery_surface,binary,most-frequent impute only
+at_junction,binary,most-frequent impute only
+is_single_vehicle_collision,binary,most-frequent impute only
+is_multi_vehicle_pileup,binary,most-frequent impute only
+is_heavy_vehicle_involved,binary,most-frequent impute only
+unprotected_on_high_speed_road,binary,most-frequent impute only
+pedestrian_in_unlit_dark,binary,most-frequent impute only
