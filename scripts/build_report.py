@@ -1111,13 +1111,20 @@ def build_docx(data: Dict[str, Any], texts: Dict[str, Any], destination: Path) -
 # ===========================================================================
 
 def pdf_markup(text: str) -> str:
-    """Convert the restricted markdown subset into ReportLab inline markup."""
+    """Convert the restricted markdown subset into ReportLab inline markup.
+
+    A note on long identifiers: a zero-width space would give ReportLab a clean
+    break opportunity after each underscore, but Courier has no glyph for it and
+    renders a visible box instead. Long column names are therefore set in the
+    body sans font inside the dictionary table, which is narrower and wraps
+    acceptably without needing one.
+    """
     import html
     import re
 
     escaped = html.escape(text, quote=False)
-    escaped = re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", escaped)
-    escaped = re.sub(r"`(.+?)`", r'<font face="Courier" size="8.6">\1</font>', escaped)
+    escaped = re.sub(r"\*\*(.+?)\*\*", r"<b></b>", escaped)
+    escaped = re.sub(r"`(.+?)`", r'<font face="Courier" size="8.6"></font>', escaped)
     return escaped
 
 
@@ -1256,9 +1263,12 @@ def build_pdf(data: Dict[str, Any], texts: Dict[str, Any], destination: Path) ->
         if len(meaning) > 150:
             meaning = meaning[:147].rsplit(" ", 1)[0] + "..."
         pct = missing.loc[column, "true_missing_pct"] if column in missing.index else 0.0
-        rows.append([f"`{column}`", conceptual_type(column, d["raw"][column]), meaning,
+        # Plain text, not a code span: Helvetica is narrower than Courier and
+        # wraps long names such as did_police_officer_attend_scene_of_accident
+        # without the tofu boxes a zero-width space would introduce.
+        rows.append([column, conceptual_type(column, d["raw"][column]), meaning,
                      f"{pct:.1f}%", note.get("role", "Input feature")])
-    make_table(rows, [3.1, 2.6, 7.0, 1.2, 2.1], 6.3)
+    make_table(rows, [3.7, 2.5, 6.3, 1.3, 2.2], 6.3)
 
     story.append(Paragraph("3.4&nbsp; Two distinctions that matter", h2))
     paragraph("**A numeric identifier is not a numeric feature.** `collision_index` is a "
@@ -1379,20 +1389,26 @@ def build_pdf(data: Dict[str, Any], texts: Dict[str, Any], destination: Path) ->
     paragraph("All eight chart types required by the assignment are presented below. Each was "
               "chosen because it suits the question being asked, and each is interpreted "
               "rather than merely displayed.")
+    from PIL import Image as PILImage
+    from reportlab.platypus import KeepTogether
+
     for index, (filename, chart_type, caption) in enumerate(figure_list(), start=1):
         path = resolve_path("outputs/figures", filename)
         if not path.is_file():
             continue
-        story.append(Paragraph(f"Figure {index} - {chart_type}", h2))
-        from PIL import Image as PILImage
-
         with PILImage.open(path) as image:
             width, height = image.size
         display_width = 15.6 * cm
-        story.append(Image(str(path), width=display_width,
-                           height=display_width * height / width))
-        story.append(Spacer(1, 4))
-        paragraph(f"Figure {index}. {caption}", caption_style)
+        # KeepTogether binds the heading, the figure and its caption into one
+        # block, so a figure that does not fit moves to the next page *with*
+        # its heading instead of leaving it orphaned at the foot of this one.
+        story.append(KeepTogether([
+            Paragraph(f"Figure {index} - {chart_type}", h2),
+            Image(str(path), width=display_width,
+                  height=display_width * height / width),
+            Spacer(1, 4),
+            Paragraph(pdf_markup(f"Figure {index}. {caption}"), caption_style),
+        ]))
     story.append(PageBreak())
 
     # ---- 6 ----
