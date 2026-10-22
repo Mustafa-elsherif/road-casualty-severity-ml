@@ -1,0 +1,24 @@
+# CET341 Data Cleansing & Preprocessing - pinned dependency set (Python 3.12)
+pandas==2.2.3
+numpy==2.1.3
+pyarrow==18.1.0
+matplotlib==3.9.3
+seaborn==0.13.2
+plotly==5.24.1
+scikit-learn==1.5.2
+imbalanced-learn==0.12.4
+joblib==1.4.2
+PyYAML==6.0.2
+openpyxl==3.1.5
+jupyter==1.1.1
+ipykernel==6.29.5
+nbformat==5.10.4
+nbconvert==7.16.4
+streamlit==1.40.2
+pytest==8.3.4
+python-docx==1.1.2
+python-pptx==1.0.2
+reportlab==4.2.5
+pillow==11.3.0
+pypdf==6.21.2
+requests==2.32.3

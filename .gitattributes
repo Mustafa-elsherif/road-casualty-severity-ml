@@ -1,0 +1,29 @@
+# Normalise line endings so the repository is identical on Windows and Linux.
+* text=auto eol=lf
+
+# Windows-only scripts keep CRLF.
+*.ps1   text eol=crlf
+*.bat   text eol=crlf
+*.cmd   text eol=crlf
+
+# Binary files must never be line-ending converted or diffed as text.
+*.png     binary
+*.jpg     binary
+*.jpeg    binary
+*.gif     binary
+*.pdf     binary
+*.docx    binary
+*.pptx    binary
+*.xlsx    binary
+*.joblib  binary
+*.parquet binary
+
+# Notebooks are JSON; treat them as text but keep diffs readable.
+*.ipynb text
+
+# Keep generated artefacts out of the language statistics on GitHub.
+outputs/**    linguist-generated=true
+reports/**    linguist-generated=true
+docs/DATASET_DICTIONARY.md   linguist-generated=true
+docs/DATA_QUALITY_REPORT.md  linguist-generated=true
+docs/MODEL_CARD.md           linguist-generated=true
