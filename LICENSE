@@ -1,6 +1,6 @@
 MIT License
 
-Copyright (c) 2026 CET341 Project Team
+Copyright (c) 2026 Mustafa ElSherif
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -19,26 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
--------------------------------------------------------------------------------
-DATA LICENCE - SEPARATE, AND NOT COVERED BY THE MIT LICENCE ABOVE
--------------------------------------------------------------------------------
-
-The MIT Licence above applies to the SOURCE CODE AND DOCUMENTATION in this
-repository only. It does not apply to the data.
-
-The Road Safety Data (STATS19) used by this project is Crown copyright,
-published by the Department for Transport under the Open Government Licence
-v3.0:
-
-    https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
-
-Required attribution:
-
-    Contains public sector information licensed under the Open Government
-    Licence v3.0. Source: Department for Transport, Road Safety Data
-    (STATS19), https://www.gov.uk/government/statistics/road-safety-data,
-    accessed October 2026.
-
-The raw data files are not distributed with this repository. They are
-downloaded directly from the publisher by scripts/download_data.py.
